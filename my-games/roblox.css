@@ -1,0 +1,128 @@
+.games-page {
+  display: block;
+  width: min(980px, calc(100% - 32px));
+  margin: clamp(32px, 6vw, 64px) auto;
+  text-align: left;
+}
+
+.games-intro {
+  max-width: 620px;
+  margin-bottom: 28px;
+}
+
+.games-intro h1 {
+  margin: 0 0 8px;
+  color: #f1f5f9;
+  font-size: clamp(2rem, 5vw, 2.6rem);
+  letter-spacing: -0.04em;
+}
+
+.games-intro p {
+  margin: 0;
+  color: #aab4c3;
+  line-height: 1.6;
+}
+
+#roblox-games {
+  padding: 0;
+}
+
+.rbx-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 390px), 1fr));
+  gap: 14px;
+}
+
+.rbx-card {
+  display: grid;
+  grid-template-columns: 132px 1fr;
+  overflow: hidden;
+  border: 1px solid #2c3852;
+  border-radius: 8px;
+  background: #192231;
+  color: #cdd6f4;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.rbx-card:hover {
+  border-color: #667b9a;
+  background: #1d293a;
+}
+
+.rbx-thumb,
+.rbx-placeholder {
+  display: block;
+  width: 132px;
+  height: 132px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  background: #202a39;
+}
+
+.rbx-placeholder {
+  display: grid;
+  place-items: center;
+  padding: 8px;
+  box-sizing: border-box;
+  color: #8793a7;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.rbx-body {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 14px 16px;
+}
+
+.rbx-title {
+  margin: 0 0 6px;
+  color: #f1f5f9;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.rbx-desc {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0 0 12px;
+  color: #aab4c3;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.rbx-stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid #2c3852;
+  color: #aab4c3;
+  font-size: 0.8rem;
+}
+
+.rbx-play {
+  color: #9fc2ff;
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .rbx-card {
+    grid-template-columns: 112px 1fr;
+  }
+
+  .rbx-thumb,
+  .rbx-placeholder {
+    width: 112px;
+    height: 112px;
+  }
+
+  .rbx-body {
+    padding: 12px;
+  }
+}

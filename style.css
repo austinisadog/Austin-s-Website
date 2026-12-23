@@ -1,0 +1,50 @@
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #cdd6f4;
+  background-color: #141a25;
+}
+
+main {
+  display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+}
+
+header {
+  height: 50px;
+  background-color: #2e3f5d;
+  border-radius: 10px;
+  padding: 1px;
+  display: flex;
+  align-items: center; 
+}
+
+header h3 {
+  margin: 0;
+  margin-left: 15px;
+  margin-right: 7.5px;
+}
+
+header a, a:visited {
+  color: inherit;
+  margin: 7.5px;
+}
+
+button {
+  margin-top: 1rem;
+  padding: .65rem 1.4rem;
+  background: #89b4fa;
+  color: #1e1e2e;
+  border: 0;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform .15s ease;
+}
+button:hover { transform: translateY(-1px); }
+
+iframe{
+  margin: 25px;
+}

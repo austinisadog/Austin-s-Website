@@ -1,0 +1,104 @@
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 25px;
+  padding: 50px 50px 0;
+}
+
+.avatar-wrapper {
+  display: flex;
+  align-items: flex-end;
+  width: 60px;
+  height: 72px;
+  background: url("https://cdn.scratch.mit.edu/scratchr2/static/__3d515a25e980eef4581707a5cbd86b29__/membership/cat-ears.svg") no-repeat top / contain;
+}
+
+.avatar-img {
+  width: 60px;
+  height: 60px;
+  border: 2px solid #faa51d;
+  border-radius: 17%;
+  box-sizing: border-box;
+}
+
+.comment {
+  display: flex;
+  gap: 14px;
+  width: 100%;
+  max-width: 750px;
+  text-align: left;
+  font-family: sans-serif;
+}
+
+.info {
+  flex: 1;
+}
+
+.name {
+  display: inline-block;
+  margin-bottom: 5px;
+  font: bold 13px sans-serif;
+  color: #4d97ff;
+  text-decoration: none;
+}
+
+.content {
+  position: relative;
+  background: #242628;
+  border: 1px solid #484a4d;
+  border-radius: 0 5px 5px 5px;
+  padding: 10px 12px;
+  color: #dcdcdc;
+  font-size: 13px;
+}
+
+.content::before,
+.content::after {
+  content: "";
+  position: absolute;
+  border-bottom: 10px solid transparent;
+}
+
+.content::before {
+  top: -1px;
+  left: -10px;
+  border-right: 10px solid #484a4d;
+}
+
+.content::after {
+  top: 0;
+  left: -8px;
+  border-right: 8px solid #242628;
+}
+
+.time {
+  display: block;
+  margin-top: 12px;
+  font-size: 11px;
+  color: #8c8c8c;
+}
+
+.games-btn {
+  text-decoration: none;
+}
+
+table {
+  border-style: solid;
+  width: 100%;
+}
+
+td {
+  width: 50%;
+  padding: 10px;
+}
+
+.about-me {
+  border-right: solid;
+}
+
+.button-group {
+  display: flex;
+  gap: 15px; /* Adjusts the space between the two buttons */
+  align-items: center; /* Keeps them vertically aligned */
+}

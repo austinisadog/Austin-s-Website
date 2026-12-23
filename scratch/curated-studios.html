@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curated Studios - Austin's website</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="curated-studios.css">
+</head>
+
+<body>
+  <header id="main-header"></header>
+  <main class="studios-page">
+    <a class="studios-back" href="../scratch.html">&larr; Back to Scratch</a>
+    <div class="studios-intro">
+      <h1>Studios I curate</h1>
+    </div>
+    <div class="studios-tools">
+      <label class="visually-hidden" for="studio-search">Search studios</label>
+      <input id="studio-search" type="search" placeholder="Search studios">
+      <p id="studio-count" role="status" aria-live="polite">Loading studios...</p>
+    </div>
+    <div id="studio-grid" class="studio-grid"></div>
+    <p id="studio-error" class="studio-error" role="alert" hidden></p>
+  </main>
+  <script src="../header.js"></script>
+  <script src="curated-studios.js"></script>
+</body>
+
+</html>

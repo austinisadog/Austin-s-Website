@@ -1,0 +1,116 @@
+.games-hub {
+  display: block;
+  width: min(920px, calc(100% - 32px));
+  margin: clamp(44px, 8vw, 88px) auto;
+  text-align: left;
+}
+
+.games-intro {
+  margin-bottom: 30px;
+}
+
+.games-intro h1 {
+  margin: 0 0 10px;
+  color: #f1f5f9;
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  letter-spacing: -0.05em;
+  line-height: 1.05;
+}
+
+.games-intro p {
+  margin: 0;
+  color: #aab4c3;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.platform-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.platform-card {
+  --platform-accent: #89b4fa;
+  display: flex;
+  min-height: 224px;
+  flex-direction: column;
+  padding: 24px;
+  border: 1px solid #2c3852;
+  border-top: 3px solid var(--platform-accent);
+  border-radius: 10px;
+  background: #192231;
+  color: #cdd6f4;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.platform-card--scratch {
+  --platform-accent: #ffbd59;
+}
+
+.platform-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--platform-accent);
+  background: #1d293a;
+}
+
+.platform-card:focus-visible {
+  outline: 2px solid var(--platform-accent);
+  outline-offset: 3px;
+}
+
+.platform-kicker {
+  color: var(--platform-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.platform-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 24px 0 6px;
+}
+
+.platform-logo {
+  display: block;
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.platform-card h2 {
+  margin: 0;
+  color: #f1f5f9;
+  font-size: 1.75rem;
+  letter-spacing: -0.03em;
+}
+
+.platform-card p {
+  margin: 0 0 24px;
+  color: #aab4c3;
+  line-height: 1.5;
+}
+
+.platform-action {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid #2c3852;
+  color: var(--platform-accent);
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .platform-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .platform-card {
+    min-height: 190px;
+  }
+}
