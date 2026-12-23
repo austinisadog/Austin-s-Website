@@ -1,0 +1,37 @@
+.home-page {
+  min-height: calc(100vh - 82px);
+  padding: 48px 16px;
+  justify-content: flex-start;
+}
+
+.welcome-card {
+  width: min(680px, 100%);
+  padding: 28px 32px;
+  border: 1px solid #2c3852;
+  border-top: 3px solid #89b4fa;
+  border-radius: 12px;
+  background: #192231;
+  box-shadow: 0 14px 36px rgba(5, 10, 20, 0.18);
+}
+
+.welcome-kicker {
+  display: block;
+  margin-bottom: 8px;
+  color: #89b4fa;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.welcome-card h1 {
+  margin: 0 0 8px;
+  color: #f1f5f9;
+  letter-spacing: -0.02em;
+}
+
+.welcome-card p {
+  margin: 0;
+  color: #aab4c3;
+  line-height: 1.6;
+}
