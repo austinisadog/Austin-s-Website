@@ -31,4 +31,24 @@ button {
   transition: transform .15s ease;
 }
 button:hover { transform: translateY(-1px); }
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .25rem;
+}
+.actions a {
+  display: inline-flex;
+  text-decoration: none;
+}
+.dont-show-option {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  margin-top: 0;
+  color: #cdd6f4;
+  cursor: pointer;
+}
+.dont-show-option input { accent-color: #89b4fa; }
 #out { color: #a6e3a1; min-height: 1.2em; }

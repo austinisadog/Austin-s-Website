@@ -11,7 +11,13 @@
   <main class="card">
     <h1>Welcome to Austin's website!</h1>
     <p><br>This website is still in beta. Expect bugs and missing pages.<br><br>Press the button below to continue</p>
-    <a href="home.html"><button >Click here</button></a>
+    <div class="actions">
+      <a href="home.html"><button type="button">Click here</button></a>
+      <label class="dont-show-option">
+        <input type="checkbox" id="dont-show-again">
+        Don't show me again
+      </label>
+    </div>
     <p id="out"></p>
   </main>
   <script src="script.js"></script>
