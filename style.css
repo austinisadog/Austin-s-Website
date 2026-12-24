@@ -14,22 +14,85 @@ main {
 
 header {
   height: 50px;
+  min-height: 50px;
+  box-sizing: border-box;
   background-color: #2e3f5d;
   border-radius: 10px;
   padding: 1px;
   display: flex;
-  align-items: center; 
+  align-items: center;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
 }
 
 header h3 {
+  flex: 0 0 auto;
   margin: 0;
   margin-left: 15px;
   margin-right: 7.5px;
 }
 
 header a, a:visited {
+  flex: 0 0 auto;
   color: inherit;
   margin: 7.5px;
+}
+
+header a p {
+  margin: 0;
+  white-space: nowrap;
+}
+
+#theme-toggle {
+  margin: 0 12px 0 auto;
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background: #253450;
+  color: #f8fafc;
+  transition: background-color 350ms ease, color 350ms ease, border-color 350ms ease, transform 500ms ease;
+}
+
+#theme-toggle:hover {
+  transform: rotate(12deg) scale(1.04);
+}
+
+.theme-icon {
+  grid-area: 1 / 1;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+  transition: opacity 400ms ease, transform 550ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.theme-icon--sun {
+  opacity: 0;
+  transform: rotate(-70deg) scale(0.75);
+}
+
+.theme-icon--moon {
+  opacity: 1;
+  transform: rotate(0) scale(1);
+}
+
+html[data-theme="light"] .theme-icon--sun {
+  opacity: 1;
+  transform: rotate(0) scale(1);
+}
+
+html[data-theme="light"] .theme-icon--moon {
+  opacity: 0;
+  transform: rotate(70deg) scale(0.75);
 }
 
 button {
@@ -47,4 +110,184 @@ button:hover { transform: translateY(-1px); }
 
 iframe{
   margin: 25px;
+}
+
+html[data-theme] body,
+html[data-theme] header,
+html[data-theme] button,
+html[data-theme] .welcome-card,
+html[data-theme] .platform-card,
+html[data-theme] .rbx-card,
+html[data-theme] .studio-card,
+html[data-theme] .python-run-guide,
+html[data-theme] .content,
+html[data-theme] #studio-search {
+  transition: color 380ms ease, background-color 380ms ease, border-color 380ms ease, transform 180ms ease;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html[data-theme="light"] {
+  color-scheme: light;
+}
+
+html[data-theme="light"] body {
+  color: #263248;
+  background-color: #f4f6fb;
+}
+
+html[data-theme="light"] header {
+  background-color: #dce5f2;
+  color: #253450;
+}
+
+html[data-theme="light"] button {
+  background: #2563eb;
+  color: #fff;
+}
+
+html[data-theme="light"] #theme-toggle {
+  border-color: #cbd5e1;
+  background: #fff;
+  color: #253450;
+}
+
+html[data-theme="light"] .welcome-card,
+html[data-theme="light"] .platform-card,
+html[data-theme="light"] .rbx-card,
+html[data-theme="light"] .studio-card,
+html[data-theme="light"] .python-run-guide {
+  border-color: #cbd5e1;
+  background-color: #fff;
+  color: #334155;
+}
+
+html[data-theme="light"] .welcome-card {
+  border-top-color: #2563eb;
+}
+
+html[data-theme="light"] .welcome-kicker {
+  color: #2563eb;
+}
+
+html[data-theme="light"] .platform-card {
+  --platform-accent: #2563eb;
+  border-top-color: var(--platform-accent);
+}
+
+html[data-theme="light"] .platform-card--scratch {
+  --platform-accent: #f8772c;
+}
+
+html[data-theme="light"] .platform-card--python {
+  --platform-accent: #2563eb;
+}
+
+html[data-theme="light"] .welcome-card h1,
+html[data-theme="light"] .platform-card h2,
+html[data-theme="light"] .games-intro h1,
+html[data-theme="light"] .rbx-title,
+html[data-theme="light"] .studios-intro h1,
+html[data-theme="light"] .studio-card h2,
+html[data-theme="light"] .python-run-guide h2 {
+  color: #172033;
+}
+
+html[data-theme="light"] .welcome-card p,
+html[data-theme="light"] .platform-card p,
+html[data-theme="light"] .games-intro p,
+html[data-theme="light"] .rbx-desc,
+html[data-theme="light"] .rbx-stats,
+html[data-theme="light"] .studios-back,
+html[data-theme="light"] #studio-count,
+html[data-theme="light"] .studios-intro p {
+  color: #536176;
+}
+
+html[data-theme="light"] .platform-card:hover,
+html[data-theme="light"] .rbx-card:hover,
+html[data-theme="light"] .studio-card:hover {
+  background-color: #f8fafc;
+}
+
+html[data-theme="light"] .rbx-thumb,
+html[data-theme="light"] .rbx-placeholder,
+html[data-theme="light"] .studio-card img {
+  background-color: #f1f5f9;
+}
+
+html[data-theme="light"] .rbx-placeholder {
+  color: #64748b;
+}
+
+html[data-theme="light"] .rbx-play {
+  color: #1d4ed8;
+}
+
+html[data-theme="light"] .content {
+  border-color: #cbd5e1;
+  background-color: #fff;
+  color: #334155;
+}
+
+html[data-theme="light"] .content::before {
+  border-right-color: #cbd5e1;
+}
+
+html[data-theme="light"] .content::after {
+  border-right-color: #fff;
+}
+
+html[data-theme="light"] .time {
+  color: #64748b;
+}
+
+html[data-theme="light"] .name {
+  color: #1d4ed8;
+}
+
+html[data-theme="light"] table,
+html[data-theme="light"] td {
+  border-color: #64748b;
+}
+
+html[data-theme="light"] #studio-search {
+  border-color: #cbd5e1;
+  background-color: #fff;
+  color: #172033;
+}
+
+html[data-theme="light"] .python-run-guide pre {
+  background-color: #f1f5f9;
+}
+
+html[data-theme="light"] .python-run-guide code {
+  color: #172033;
+}
+
+html[data-theme="light"] .studios-back:hover {
+  color: #172033;
+}
+
+html[data-theme="light"] .studio-error {
+  color: #b91c1c;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #theme-toggle,
+  .theme-icon,
+  html[data-theme] body,
+  html[data-theme] header,
+  html[data-theme] button,
+  html[data-theme] .welcome-card,
+  html[data-theme] .platform-card,
+  html[data-theme] .rbx-card,
+  html[data-theme] .studio-card,
+  html[data-theme] .python-run-guide,
+  html[data-theme] .content,
+  html[data-theme] #studio-search {
+    transition: none;
+  }
 }

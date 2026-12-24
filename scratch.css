@@ -84,17 +84,15 @@
 }
 
 table {
-  border-style: solid;
+  border: 3px solid #667b9a;
+  border-collapse: collapse;
   width: 100%;
 }
 
 td {
   width: 50%;
   padding: 10px;
-}
-
-.about-me {
-  border-right: solid;
+  border: 3px solid #667b9a;
 }
 
 .button-group {

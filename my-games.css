@@ -46,11 +46,23 @@
 }
 
 .platform-card--scratch {
-  --platform-accent: #ffbd59;
+  --platform-accent: #ff9f1c;
 }
 
 .platform-card--python {
   --platform-accent: #3776ab;
+}
+
+.platform-logo.platform-logo--light {
+  display: none;
+}
+
+html[data-theme="light"] .platform-logo--dark {
+  display: none;
+}
+
+html[data-theme="light"] .platform-logo--light {
+  display: block;
 }
 
 .platform-card:hover {

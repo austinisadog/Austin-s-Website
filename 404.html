@@ -4,10 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>404 - Austin's website</title>
+  <script src="theme.js"></script>
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="stylesheet" href="index.css">
 </head>
 <body>
+  <button id="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+    <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="12" cy="12" r="4"></circle>
+      <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+    </svg>
+    <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"></path>
+    </svg>
+  </button>
   <main class="card">
     <h1>404 - Page Not Found</h1>
     <p><br>The page you are looking for was not found.<br><br>As this website is still in beta, <b>your page may have not been created yet</b>.<br><br>For now, use the button below to return to the home page.</p>
