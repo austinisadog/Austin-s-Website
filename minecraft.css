@@ -1,0 +1,78 @@
+.construction-page {
+  width: min(680px, calc(100% - 32px));
+  min-height: calc(100vh - 82px);
+  margin: 0 auto;
+  padding: 48px 0;
+  justify-content: center;
+}
+
+.construction-card {
+  width: 100%;
+  padding: 36px 32px;
+  border: 1px solid #2c3852;
+  border-top: 3px solid #89b4fa;
+  border-radius: 12px;
+  background: #192231;
+  box-shadow: 0 14px 36px rgba(5, 10, 20, 0.18);
+}
+
+.construction-icon {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.construction-label {
+  margin: 0 0 8px;
+  color: #89b4fa;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.construction-card h1 {
+  margin: 0 0 10px;
+  color: #f1f5f9;
+  font-size: clamp(2rem, 6vw, 3rem);
+  letter-spacing: -0.04em;
+}
+
+.construction-card > p:not(.construction-label) {
+  margin: 0;
+  color: #aab4c3;
+  line-height: 1.6;
+}
+
+.construction-link {
+  display: inline-block;
+  margin-top: 22px;
+  color: #89b4fa;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.construction-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+html[data-theme="light"] .construction-card {
+  border-color: #cbd5e1;
+  border-top-color: #2563eb;
+  background: #fff;
+}
+
+html[data-theme="light"] .construction-label,
+html[data-theme="light"] .construction-link {
+  color: #1d4ed8;
+}
+
+html[data-theme="light"] .construction-card h1 {
+  color: #172033;
+}
+
+html[data-theme="light"] .construction-card > p:not(.construction-label) {
+  color: #536176;
+}

@@ -13,7 +13,7 @@
   <header id="main-header"></header>
   <main class="home-page">
     <section class="welcome-card">
-      <h1>Welcome to Austin's Website!</h1>
+      <h1><button class="welcome-secret-trigger" id="welcome-secret-trigger" type="button">Welcome to Austin's Website!</button></h1>
       <p>Use the navigation above to explore Austin's games and profiles.</p>
     </section>
     <a class="featured-project" href="https://scratch.mit.edu/projects/1384465344/" target="_blank" rel="noopener">
@@ -44,7 +44,23 @@
         </ul>
       </section>
     </div>
+    <section class="secret-game" id="secret-game" aria-labelledby="secret-game-heading" hidden>
+      <span class="welcome-kicker">You found a secret!</span>
+      <h2 id="secret-game-heading" tabindex="-1">Star Catcher</h2>
+      <p class="secret-game-instructions">Catch as many stars as you can in 15 seconds!</p>
+      <div class="secret-game-stats">
+        <span id="secret-game-score">Score: 0</span>
+        <span id="secret-game-time">Time: 15</span>
+        <span id="secret-game-best">Best: 0</span>
+      </div>
+      <div class="secret-game-arena" id="secret-game-arena">
+        <button class="secret-game-target" id="secret-game-target" type="button" aria-label="Catch the star" hidden>★</button>
+      </div>
+      <button class="secret-game-start" id="secret-game-start" type="button">Start game</button>
+      <p class="secret-game-status" id="secret-game-status" role="status" aria-live="polite">Ready when you are.</p>
+    </section>
   </main>
   <script src="header.js"></script>
+  <script src="home-easter-egg.js"></script>
 </body>
 </html>
