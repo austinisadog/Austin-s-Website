@@ -92,59 +92,61 @@ function renderHeader(data, headerUrl) {
     window.updateThemeToggles();
     updateExternalLinksToggle();
 
-    // Example: "/my-games/roblox/" -> ["my-games", "roblox"]
-    const segments = window.location.pathname
+    const siteRootPath = new URL('.', headerUrl).pathname;
+    const currentPath = window.location.pathname.startsWith(siteRootPath)
+        ? window.location.pathname.slice(siteRootPath.length)
+        : window.location.pathname.replace(/^\/+/, '');
+    const currentSegments = currentPath
         .toLowerCase()
         .split('/')
-        .filter(Boolean);
+        .filter(Boolean)
+        .map(segment => segment.replace(/\.html?$/i, ''));
 
-    const topSection = segments[0] || '';
     const links = header.querySelectorAll('a');
 
     links.forEach(link => {
         const pTag = link.querySelector('p');
         const hrefAttr = link.getAttribute('href');
         const resolvedHref = hrefAttr ? new URL(hrefAttr, headerUrl) : null;
-        const linkText = link.textContent.trim().toLowerCase();
-        const slug = linkText.replace(/\s+/g, '-');
-        const compactTopSection = topSection.replace(/[\s-]+/g, '');
-        const compactText = linkText.replace(/[\s-]+/g, '');
 
         if (resolvedHref && !hrefAttr.startsWith('http')) {
             link.href = resolvedHref.href;
         }
 
-        let isMatch = false;
+        const targetPath = resolvedHref && resolvedHref.pathname.startsWith(siteRootPath)
+            ? resolvedHref.pathname.slice(siteRootPath.length)
+            : resolvedHref ? resolvedHref.pathname.replace(/^\/+/, '') : '';
+        const targetSegments = targetPath
+            .toLowerCase()
+            .split('/')
+            .filter(Boolean)
+            .map(segment => segment.replace(/\.html?$/i, ''));
+        const currentTopSection = currentSegments[0] === 'index'
+            ? 'home'
+            : currentSegments[0];
+        const targetTopSection = targetSegments[0] === 'index'
+            ? 'home'
+            : targetSegments[0];
+        const isHomePage = currentSegments.length === 0;
+        const isMatch = Boolean(
+            targetSegments.length &&
+            (
+                currentTopSection === targetTopSection ||
+                (isHomePage && targetTopSection === 'home')
+            )
+        );
 
-        if (
-            resolvedHref &&
-            resolvedHref.protocol === window.location.protocol &&
-            resolvedHref.host === window.location.host
-        ) {
-            const targetSegments = resolvedHref.pathname
-                .toLowerCase()
-                .split('/')
-                .filter(Boolean);
-
-            if (targetSegments.length === 0 && segments.length === 0) {
-                isMatch = true;
-            } else if (targetSegments.length === 1 && topSection === targetSegments[0]) {
-                isMatch = true;
-            } else if (targetSegments.length > 1 && targetSegments.join('/') === segments.join('/')) {
-                isMatch = true;
-            }
-        } else if (linkText) {
-            if (compactText === 'mygames') {
-                isMatch = compactTopSection === 'mygames';
-            } else {
-                isMatch = topSection === slug;
-            }
+        const fontWeight = isMatch ? '700' : '400';
+        link.style.setProperty('font-weight', fontWeight, 'important');
+        link.style.setProperty('text-decoration', 'none', 'important');
+        if (isMatch) {
+            link.setAttribute('aria-current', 'page');
+        } else {
+            link.removeAttribute('aria-current');
         }
-
-        const decoration = isMatch ? 'underline' : 'none';
-        link.style.setProperty('text-decoration', decoration, 'important');
         if (pTag) {
-            pTag.style.setProperty('text-decoration', decoration, 'important');
+            pTag.style.setProperty('font-weight', fontWeight, 'important');
+            pTag.style.setProperty('text-decoration', 'none', 'important');
         }
     });
 }
