@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Python Projects - Austin's website</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../my-games.css">
+</head>
+<body>
+  <header id="main-header"></header>
+  <main class="games-hub">
+    <section class="games-intro">
+      <h1>My Python projects</h1>
+      <p>Please note they are very bad and probably not worth your time.</p>
+    </section>
+    <div class="platform-grid">
+      <a class="platform-card" href="../downloads/coin-collector.zip" download>
+        <h2>Coin Collector</h2>
+        <p>Download the Coin Collector Python game as a ZIP file.</p>
+        <span class="platform-action">Download ZIP <span aria-hidden="true">&darr;</span></span>
+      </a>
+      <a class="platform-card" href="../downloads/red-alert.zip" download>
+        <h2>Red Alert</h2>
+        <p>Download the Red Alert Python game as a ZIP file.</p>
+        <span class="platform-action">Download ZIP <span aria-hidden="true">&darr;</span></span>
+      </a>
+      <a class="platform-card" href="../downloads/shoot-the-fruit.zip" download>
+        <h2>Shoot the Fruit</h2>
+        <p>Download the Shoot the Fruit Python game as a ZIP file.</p>
+        <span class="platform-action">Download ZIP <span aria-hidden="true">&darr;</span></span>
+      </a>
+    </div>
+    <section class="python-run-guide" aria-labelledby="python-run-heading">
+      <h2 id="python-run-heading">How to run</h2>
+      <ol>
+        <li>
+          <strong>Requirements:</strong> Install Python 3.12 or 3.11. Python 3.15+ is not currently supported by Pygame Zero.
+        </li>
+        <li>
+          <strong>One-time setup:</strong> Unzip the entire project folder and keep its <code>images</code> folder next to the Python file. Open a terminal in the unzipped folder, then install Pygame Zero:
+          <pre><code>pip install pgzero</code></pre>
+        </li>
+        <li>
+          <strong>Run a game:</strong> In that same terminal, run the command for the project:
+          <ul>
+            <li>Coin Collector: <code>python coin-collector.py</code></li>
+            <li>Red Alert: <code>python red.py</code></li>
+            <li>Shoot the Fruit: <code>python shoot-the-fruit.py</code></li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <script src="../header.js"></script>
+</body>
+</html>
