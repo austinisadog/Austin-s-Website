@@ -1,5 +1,4 @@
 const username = 'austinisadog';
-const pageSize = 40;
 const searchInput = document.getElementById('studio-search');
 const studioGrid = document.getElementById('studio-grid');
 const studioCount = document.getElementById('studio-count');
@@ -48,31 +47,17 @@ function renderStudios() {
 
 async function loadStudios() {
     try {
-        let offset = 0;
-
-        while (true) {
-            const params = new URLSearchParams({
-                limit: String(pageSize),
-                offset: String(offset)
-            });
-            const response = await fetch(
-                `https://api.scratch.mit.edu/users/${encodeURIComponent(username)}/studios/curate?${params}`
-            );
-
-            if (!response.ok) {
-                throw new Error(`Scratch returned HTTP ${response.status}`);
-            }
-
-            const page = await response.json();
-            if (!Array.isArray(page)) {
-                throw new Error('Scratch returned an unexpected studio list.');
-            }
-
-            studios.push(...page);
-            if (page.length < pageSize) break;
-            offset += pageSize;
+        const response = await fetch('../scratch-data.json', { cache: 'no-store' });
+        if (!response.ok) {
+            throw new Error(`Scratch data returned HTTP ${response.status}`);
         }
 
+        const data = await response.json();
+        if (!Array.isArray(data.studios)) {
+            throw new Error('Scratch data did not include a studio list.');
+        }
+
+        studios = data.studios;
         renderStudios();
     } catch (error) {
         console.error('Could not load curated Scratch studios:', error);

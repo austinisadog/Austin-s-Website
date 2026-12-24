@@ -95,6 +95,19 @@ td {
   border: 3px solid #667b9a;
 }
 
+.scratch-profile-text {
+  margin-top: 12px;
+  white-space: pre-wrap;
+}
+
+.scratch-profile-load-status {
+  width: 100%;
+  margin: 0;
+  color: #aab4c3;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
 .button-group {
   display: flex;
   gap: 15px; /* Adjusts the space between the two buttons */
