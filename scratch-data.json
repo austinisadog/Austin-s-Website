@@ -1,228 +1,228 @@
 {
-    "profile":  {
-                    "bio":  "Sorry if I\u0027m not active\n\nI like helping out with studios, and I make some projects from time to time\n\nCurated studio count: 44\n-\nDecided to start on a new account\nVisit my old account: @justin213happy",
-                    "status":  "T̶h̶e̶ ̶v̶e̶r̶y̶ ̶b̶a̶d̶ ̶c̶r̶o̶s̶s̶y̶ ̶r̶o̶a̶d̶ ̶t̶h̶i̶n̶g̶\nI gave up on that\n\nIf you have a project idea, please tell me in the comments!"
-                },
-    "studios":  [
-                    {
-                        "id":  27202343,
-                        "title":  "✨ PeopIe Who Can Talk About Books For Years ✨",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/27202343_170x100.png"
-                    },
-                    {
-                        "id":  34602516,
-                        "title":  "Follow if You Hate Homework✅",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/34602516_170x100.png"
-                    },
-                    {
-                        "id":  35044585,
-                        "title":  "The Scratcher\u0027s Hangout Studio! (School...)",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/35044585_170x100.png"
-                    },
-                    {
-                        "id":  36018969,
-                        "title":  "Inviting everyone to be a Curator ",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/36018969_170x100.png"
-                    },
-                    {
-                        "id":  36366064,
-                        "title":  "▶️ Oranges! ◀️",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/36366064_170x100.png"
-                    },
-                    {
-                        "id":  50925760,
-                        "title":  "Have Fun Group......",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/50925760_170x100.png"
-                    },
-                    {
-                        "id":  51136933,
-                        "title":  "傾向/人気2P!yuza＆Fvi 共同なんでもスタジオ！",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51136933_170x100.png"
-                    },
-                    {
-                        "id":  51141822,
-                        "title":  "Hotdog Wonderland!",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51141822_170x100.png"
-                    },
-                    {
-                        "id":  51199901,
-                        "title":  "Pockets ♦studio♦",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51199901_170x100.png"
-                    },
-                    {
-                        "id":  51355739,
-                        "title":  "Cool kid",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51355739_170x100.png"
-                    },
-                    {
-                        "id":  51378917,
-                        "title":  "Crafting \u0026 Creating",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51378917_170x100.png"
-                    },
-                    {
-                        "id":  51441971,
-                        "title":  "★ Needle in a Haystack ★",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51441971_170x100.png"
-                    },
-                    {
-                        "id":  51526894,
-                        "title":  "⭐Goated Curators Studio⭐",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51526894_170x100.png"
-                    },
-                    {
-                        "id":  51647925,
-                        "title":  "☀️Tropical Tides☀️",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51647925_170x100.png"
-                    },
-                    {
-                        "id":  51688883,
-                        "title":  "~Inside an Atom!~",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51688883_170x100.png"
-                    },
-                    {
-                        "id":  51694459,
-                        "title":  "Kindness studio ",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51694459_170x100.png"
-                    },
-                    {
-                        "id":  51695017,
-                        "title":  " ❂Interactive Blueprints ❂",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51695017_170x100.png"
-                    },
-                    {
-                        "id":  51697621,
-                        "title":  "□ Pianos ■",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51697621_170x100.png"
-                    },
-                    {
-                        "id":  51704202,
-                        "title":  "☀☁ Weather ☁☀",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51704202_170x100.png"
-                    },
-                    {
-                        "id":  51708334,
-                        "title":  "Caves",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51708334_170x100.png"
-                    },
-                    {
-                        "id":  51827763,
-                        "title":  "Underrated projects  \u0026 scratchers",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51827763_170x100.png"
-                    },
-                    {
-                        "id":  51844292,
-                        "title":  "The Deep Sea",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51844292_170x100.png"
-                    },
-                    {
-                        "id":  51893028,
-                        "title":  "Just Pulling Your Leg!",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51893028_170x100.png"
-                    },
-                    {
-                        "id":  51916862,
-                        "title":  "▶️ ꜱᴄʀᴀᴛᴄʜ ᴄᴏᴍᴍᴏɴꜱ! ",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51916862_170x100.png"
-                    },
-                    {
-                        "id":  51934682,
-                        "title":  "~On the Moon!~",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51934682_170x100.png"
-                    },
-                    {
-                        "id":  51944774,
-                        "title":  "~ Blend In! ~",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51944774_170x100.png"
-                    },
-                    {
-                        "id":  51954392,
-                        "title":  "chaos",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51954392_170x100.png"
-                    },
-                    {
-                        "id":  51957211,
-                        "title":  "Ripples",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51957211_170x100.png"
-                    },
-                    {
-                        "id":  51962370,
-                        "title":  "The Imagination Studio ",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51962370_170x100.png"
-                    },
-                    {
-                        "id":  51964063,
-                        "title":  "Add Them More",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51964063_170x100.png"
-                    },
-                    {
-                        "id":  51965982,
-                        "title":  " ♡ watermelons ♡",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51965982_170x100.png"
-                    },
-                    {
-                        "id":  51985961,
-                        "title":  "Bubblegum Factory",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51985961_170x100.png"
-                    },
-                    {
-                        "id":  51988999,
-                        "title":  "Cycling",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51988999_170x100.png"
-                    },
-                    {
-                        "id":  51994621,
-                        "title":  "Interesting…",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/51994621_170x100.png"
-                    },
-                    {
-                        "id":  52003971,
-                        "title":  "⋆˚✿ Cozy Coding Corner⋆˚✿",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/52003971_170x100.png"
-                    },
-                    {
-                        "id":  52017524,
-                        "title":  "Bubble Tea!",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/52017524_170x100.png"
-                    },
-                    {
-                        "id":  52036060,
-                        "title":  "Noodle House",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/52036060_170x100.png"
-                    },
-                    {
-                        "id":  52037980,
-                        "title":  "A Blustery Day ༄.°",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/52037980_170x100.png"
-                    },
-                    {
-                        "id":  52046704,
-                        "title":  "▶️All Projects",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/52046704_170x100.png"
-                    },
-                    {
-                        "id":  52048815,
-                        "title":  "The Juice Bar!",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/52048815_170x100.png"
-                    },
-                    {
-                        "id":  52048939,
-                        "title":  "SushiMania!",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/52048939_170x100.png"
-                    },
-                    {
-                        "id":  52123982,
-                        "title":  "The Car Show",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/52123982_170x100.png"
-                    },
-                    {
-                        "id":  52153973,
-                        "title":  "Peaceful Parallaxes",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/52153973_170x100.png"
-                    },
-                    {
-                        "id":  52160500,
-                        "title":  "‧₊˚✧ OC World! ✧˚₊‧",
-                        "image":  "https://cdn2.scratch.mit.edu/get_image/gallery/52160500_170x100.png"
-                    }
-                ]
+  "profile": {
+    "bio": "Sorry if I'm not active\n\nI like helping out with studios, and I make some projects from time to time\n\nCurated studio count: 44\n-\nDecided to start on a new account\nVisit my old account: @justin213happy",
+    "status": "T̶h̶e̶ ̶v̶e̶r̶y̶ ̶b̶a̶d̶ ̶c̶r̶o̶s̶s̶y̶ ̶r̶o̶a̶d̶ ̶t̶h̶i̶n̶g̶\nI gave up on that\n\nIf you have a project idea, please tell me in the comments!"
+  },
+  "studios": [
+    {
+      "id": 27202343,
+      "title": "✨ PeopIe Who Can Talk About Books For Years ✨",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/27202343_170x100.png"
+    },
+    {
+      "id": 34602516,
+      "title": "Follow if You Hate Homework✅",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/34602516_170x100.png"
+    },
+    {
+      "id": 35044585,
+      "title": "The Scratcher's Hangout Studio! (School...)",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/35044585_170x100.png"
+    },
+    {
+      "id": 36018969,
+      "title": "Inviting everyone to be a Curator ",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/36018969_170x100.png"
+    },
+    {
+      "id": 36366064,
+      "title": "▶️ Oranges! ◀️",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/36366064_170x100.png"
+    },
+    {
+      "id": 50925760,
+      "title": "Have Fun Group......",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/50925760_170x100.png"
+    },
+    {
+      "id": 51136933,
+      "title": "傾向/人気2P!yuza＆Fvi 共同なんでもスタジオ！",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51136933_170x100.png"
+    },
+    {
+      "id": 51141822,
+      "title": "Hotdog Wonderland!",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51141822_170x100.png"
+    },
+    {
+      "id": 51199901,
+      "title": "Pockets ♦studio♦",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51199901_170x100.png"
+    },
+    {
+      "id": 51355739,
+      "title": "Cool kid",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51355739_170x100.png"
+    },
+    {
+      "id": 51378917,
+      "title": "Crafting & Creating",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51378917_170x100.png"
+    },
+    {
+      "id": 51441971,
+      "title": "★ Needle in a Haystack ★",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51441971_170x100.png"
+    },
+    {
+      "id": 51526894,
+      "title": "⭐Goated Curators Studio⭐",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51526894_170x100.png"
+    },
+    {
+      "id": 51647925,
+      "title": "☀️Tropical Tides☀️",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51647925_170x100.png"
+    },
+    {
+      "id": 51688883,
+      "title": "~Inside an Atom!~",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51688883_170x100.png"
+    },
+    {
+      "id": 51694459,
+      "title": "Kindness studio ",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51694459_170x100.png"
+    },
+    {
+      "id": 51695017,
+      "title": " ❂Interactive Blueprints ❂",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51695017_170x100.png"
+    },
+    {
+      "id": 51697621,
+      "title": "□ Pianos ■",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51697621_170x100.png"
+    },
+    {
+      "id": 51704202,
+      "title": "☀☁ Weather ☁☀",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51704202_170x100.png"
+    },
+    {
+      "id": 51708334,
+      "title": "Caves",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51708334_170x100.png"
+    },
+    {
+      "id": 51827763,
+      "title": "Underrated projects  & scratchers",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51827763_170x100.png"
+    },
+    {
+      "id": 51844292,
+      "title": "The Deep Sea",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51844292_170x100.png"
+    },
+    {
+      "id": 51893028,
+      "title": "Just Pulling Your Leg!",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51893028_170x100.png"
+    },
+    {
+      "id": 51916862,
+      "title": "▶️ ꜱᴄʀᴀᴛᴄʜ ᴄᴏᴍᴍᴏɴꜱ! ",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51916862_170x100.png"
+    },
+    {
+      "id": 51934682,
+      "title": "~On the Moon!~",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51934682_170x100.png"
+    },
+    {
+      "id": 51944774,
+      "title": "~ Blend In! ~",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51944774_170x100.png"
+    },
+    {
+      "id": 51954392,
+      "title": "chaos",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51954392_170x100.png"
+    },
+    {
+      "id": 51957211,
+      "title": "Ripples",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51957211_170x100.png"
+    },
+    {
+      "id": 51962370,
+      "title": "The Imagination Studio ",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51962370_170x100.png"
+    },
+    {
+      "id": 51964063,
+      "title": "Add Them More",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51964063_170x100.png"
+    },
+    {
+      "id": 51965982,
+      "title": " ♡ watermelons ♡",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51965982_170x100.png"
+    },
+    {
+      "id": 51985961,
+      "title": "Bubblegum Factory",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51985961_170x100.png"
+    },
+    {
+      "id": 51988999,
+      "title": "Cycling",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51988999_170x100.png"
+    },
+    {
+      "id": 51994621,
+      "title": "Interesting…",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/51994621_170x100.png"
+    },
+    {
+      "id": 52003971,
+      "title": "⋆˚✿ Cozy Coding Corner⋆˚✿",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/52003971_170x100.png"
+    },
+    {
+      "id": 52017524,
+      "title": "Bubble Tea!",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/52017524_170x100.png"
+    },
+    {
+      "id": 52036060,
+      "title": "Noodle House",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/52036060_170x100.png"
+    },
+    {
+      "id": 52037980,
+      "title": "A Blustery Day ༄.°",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/52037980_170x100.png"
+    },
+    {
+      "id": 52046704,
+      "title": "▶️All Projects",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/52046704_170x100.png"
+    },
+    {
+      "id": 52048815,
+      "title": "The Juice Bar!",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/52048815_170x100.png"
+    },
+    {
+      "id": 52048939,
+      "title": "SushiMania!",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/52048939_170x100.png"
+    },
+    {
+      "id": 52123982,
+      "title": "The Car Show",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/52123982_170x100.png"
+    },
+    {
+      "id": 52153973,
+      "title": "Peaceful Parallaxes",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/52153973_170x100.png"
+    },
+    {
+      "id": 52160500,
+      "title": "‧₊˚✧ OC World! ✧˚₊‧",
+      "image": "https://cdn2.scratch.mit.edu/get_image/gallery/52160500_170x100.png"
+    }
+  ]
 }
